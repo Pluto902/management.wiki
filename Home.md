@@ -1,0 +1,2 @@
+Welcome to the management wiki!
+做框架的第一个框架，希望该框架能集成spring secutrity，工作流，消息队列等等这几个是我目前了解到的希望可以慢慢扩展，也可以将该项目慢慢扩展成spring cloud，从boot拆分成cloud
